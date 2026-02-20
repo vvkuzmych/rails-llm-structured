@@ -9,3 +9,36 @@
 
 # rspec failure tracking
 .rspec_status
+
+# Ignore bundler config
+/.bundle
+
+# Ignore all logfiles and tempfiles
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore uploaded files in development
+/storage/*
+!/storage/.keep
+
+# Ignore environment variables
+.env
+.env.local
+.env.*.local
+
+# Ignore VCR cassettes with sensitive data
+spec/fixtures/vcr_cassettes/*
+!spec/fixtures/vcr_cassettes/.keep
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
